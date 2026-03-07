@@ -1,0 +1,122 @@
+[
+  {
+    "id": "soul33",
+    "type": "mobile",
+    "title": "Soul33 – The Beacon",
+    "subtitle": "Spiritual Wellness & Meditation App",
+    "description": "A spiritual guidance app serving 15,000+ users with guided meditations, mood tracking, real-time group chat, digital guidance cards, and multilingual support.",
+    "stack": ["React Native", "TypeScript", "Redux Toolkit", "WebSocket", "AWS S3", "Firebase", "react-native-track-player"],
+    "highlights": [
+      "15,000+ active users with 4.7★ App Store rating",
+      "Multilingual: English, Spanish & Mandarin",
+      "Real-time group chat supporting 200+ concurrent sessions",
+      "40% runtime performance boost via New React Native Architecture",
+      "Offline progress tracking & background audio downloads"
+    ],
+    "category": "Wellness",
+    "screens": 50,
+    "users": "15K+",
+    "rating": "4.7",
+    "appStoreUrl": "https://apps.apple.com/us/app/soul33/id1496751333",
+    "playStoreUrl": "",
+    "liveUrl": "https://www.soul33.com/the-app",
+    "color": "#00e5ff",
+    "accent": "cyan"
+  },
+  {
+    "id": "yoke",
+    "type": "mobile",
+    "title": "Yoke Yoga",
+    "subtitle": "Social Wellness & Yoga Platform",
+    "description": "Social wellness platform with TikTok-style Reels, Zego Cloud live streaming, gamification, creator verification, real-time chat, and practice insights.",
+    "stack": ["React Native", "TypeScript", "Redux Toolkit", "ZegoCloud", "Firebase", "WebSocket", "FastImage"],
+    "highlights": [
+      "TikTok-style Reels — infinite scroll, thumbnail generation, network-aware playback",
+      "Zego Cloud live streaming with real-time audience chat",
+      "React Native 0.72 → 0.79 full codebase migration",
+      "Gamification: level progression, energy/battery system & achievement popups",
+      "Full social suite: follow, comments, threading, chat, deep-link notifications"
+    ],
+    "category": "Social",
+    "screens": 100,
+    "users": "10K+",
+    "rating": "4.5",
+    "appStoreUrl": "",
+    "playStoreUrl": "",
+    "liveUrl": "",
+    "color": "#7c4dff",
+    "accent": "purple"
+  },
+  {
+    "id": "costack-barva",
+    "type": "mobile",
+    "title": "Barva Skin Therapie",
+    "subtitle": "Ayurveda E-commerce & AR Beauty App",
+    "description": "Full-featured Ayurveda beauty e-commerce app with Shopify API, AR lipstick try-on via VisionCamera, blog & video content, and real-time FCM notifications.",
+    "stack": ["React Native", "TypeScript", "Redux Toolkit", "Shopify API", "Firebase", "VisionCamera", "React Native Video"],
+    "highlights": [
+      "Full Shopify storefront — products, variants, collections, cart & customer auth",
+      "AR lipstick try-on with VisionCamera — real-time virtual makeup",
+      "FCM push notifications with deep linking & Notifee foreground handling",
+      "Offline resilience via netinfo — fallback UI & automatic retry",
+      "Firebase Crashlytics, UTM tracking & multi-environment API switching"
+    ],
+    "category": "E-commerce / AR",
+    "screens": 40,
+    "users": "5K+",
+    "rating": "4.6",
+    "appStoreUrl": "",
+    "playStoreUrl": "",
+    "liveUrl": "https://barvaskintherapie.com/",
+    "color": "#ff6b35",
+    "accent": "orange"
+  },
+  {
+    "id": "netras",
+    "type": "mobile",
+    "title": "Netra's Organic",
+    "subtitle": "Instant Indian Cuisine E-commerce App",
+    "description": "Shopify-powered mobile app for authentic instant Indian cuisine with Buy 4 Get 2 Free bundle configurator, catering flows, and real-time order tracking.",
+    "stack": ["React Native", "TypeScript", "Redux Toolkit", "Shopify API", "Firebase", "react-native-fast-image"],
+    "highlights": [
+      "Full Shopify storefront — products, collections, cart & customer auth",
+      "Buy 4 Get 2 Free bundle configurator with dynamic pricing",
+      "Home catering & B2B catering enquiry flows",
+      "Recipe blog integration from Shopify blog articles",
+      "FCM push notifications for order confirmations and status updates"
+    ],
+    "category": "Food / E-commerce",
+    "screens": 25,
+    "users": "2K+",
+    "rating": "4.5",
+    "appStoreUrl": "",
+    "playStoreUrl": "",
+    "liveUrl": "https://netras.in/",
+    "color": "#22c55e",
+    "accent": "green"
+  },
+  {
+    "id": "culture-max",
+    "type": "mobile",
+    "title": "Culture Max",
+    "subtitle": "Marathi Cultural Learning & Rewards App",
+    "description": "Cultural education app with idiom of the day, gamified rewards, sponsor integrations & redeem codes — migrated Android Java → Kotlin, iOS Obj-C → Swift.",
+    "stack": ["React Native", "TypeScript", "Redux Toolkit", "Firebase", "FastImage", "Kotlin", "Swift"],
+    "highlights": [
+      "Android Java → Kotlin & iOS Obj-C → Swift full platform migration",
+      "React Native 0.72 → 0.81.1 upgrade with New Architecture enabled",
+      "Rewards engine: points tracking, catalogue, redeem codes & history",
+      "Sponsor card integration with Fast Image logo optimisation",
+      "35% engagement boost post-migration and architecture upgrades"
+    ],
+    "category": "Education / Culture",
+    "screens": 30,
+    "users": "1K+",
+    "rating": "4.4",
+    "appStoreUrl": "",
+    "playStoreUrl": "",
+    "liveUrl": "",
+    "color": "#f59e0b",
+    "accent": "orange"
+  }
+]

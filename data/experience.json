@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "role": "Senior React Native Developer",
+    "company": "EC Info Solutions Pvt. Ltd.",
+    "companyUrl": "https://www.ecinfosolutions.com/",
+    "location": "Pune, Maharashtra",
+    "period": "Sep 2023 – Present",
+    "duration": "2.6+ years",
+    "type": "current",
+    "mobileTech": ["React Native", "Redux Toolkit", "TypeScript", "iOS / Android", "React Native Reanimated", "WebSocket", "Firebase", "Shopify API"],
+    "webTech": ["React.js", "Next.js", "Vite", "Tailwind CSS"],
+    "highlights": [
+      "Owned end-to-end development of 5 production React Native apps collectively serving 20,000+ active users with 4.5+ App Store and Play Store ratings",
+      "Architected real-time WebSocket group chat supporting 200+ concurrent sessions with swipe-to-reply, typing indicators, read receipts, and audio messages",
+      "Built full audio engine with react-native-track-player — background playback, mini-player overlay, offline progress sync, and S3 voice upload",
+      "Integrated Zego Cloud SDK for live streaming platform with real-time audience chat and viewer management for 10,000+ users",
+      "Implemented AR lipstick try-on using VisionCamera, Three.js, and MediaPipe Face Landmarker — real-time virtual makeup without a native AR SDK",
+      "Led React Native New Architecture migration (0.72 to 0.81.1) improving runtime performance by 40%; migrated Android Java to Kotlin and iOS Obj-C to Swift",
+      "Delivered full Shopify Storefront API integration across two e-commerce apps serving 7,000+ users",
+      "Reduced component re-renders by 40% via React.memo, useMemo, useCallback, and FlatList optimisation",
+      "Maintained and enhanced 4–5 additional production React Native apps post-launch — bug fixes, OS updates, dependency upgrades, and feature iterations",
+      "Established CI/CD pipelines with GitHub Actions reducing manual deployment time by 60%",
+      "Mentored 5+ junior developers on TypeScript, Redux architecture, and React Native performance patterns"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Full-Stack Developer",
+    "company": "The Special Character Pvt. Ltd.",
+    "companyUrl": "",
+    "location": "Ahmedabad, Gujarat",
+    "period": "Jan 2023 – Aug 2023",
+    "duration": "8 months",
+    "type": "past",
+    "mobileTech": [],
+    "webTech": ["React.js", "Next.js", "Tailwind CSS", "JWT", "Node.js", "MySQL"],
+    "highlights": [
+      "Built digital business card SaaS platform with Next.js and Tailwind CSS serving 10,000+ concurrent users with 95+ Google PageSpeed scores",
+      "Implemented JWT authentication with refresh token rotation handling 5,000+ daily sessions at 99.9% security compliance",
+      "Integrated payment gateways processing Rs. 1,00,000+ in monthly transactions at 99.7% success rate",
+      "Optimised MySQL queries reducing average response time from 800ms to 400ms",
+      "Delivered corporate React Native and Flutter training for 50+ developers, improving team proficiency by 40%",
+      "Authored automated test suites achieving 85% code coverage, reducing production bug reports by 40%"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "President — ISTE Students' Chapter",
+    "company": "Institute of Technology, Nirma University",
+    "companyUrl": "",
+    "location": "Ahmedabad, Gujarat",
+    "period": "Dec 2021 – Jan 2023",
+    "duration": "1 yr 2 mos",
+    "type": "past",
+    "mobileTech": [],
+    "webTech": [],
+    "highlights": [
+      "Elected President (2021–22) after serving as Executive Member (2019–21) — led technical education strategy for a 500+ member chapter",
+      "Organised 10+ hackathons, workshops, and speaker sessions including industry professionals from Infosys, TCS, and local startups",
+      "Managed and mentored 50+ member volunteer team with full ownership of budget, execution, and sponsor relations"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Web Developer — Internship",
+    "company": "Maxgen Technologies Pvt. Ltd.",
+    "companyUrl": "",
+    "location": "Ahmedabad, Gujarat",
+    "period": "Jun 2022 – Jul 2022",
+    "duration": "2 months",
+    "type": "past",
+    "mobileTech": [],
+    "webTech": ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL"],
+    "highlights": [
+      "Built full e-commerce platform for Green Agri Company covering vegetables, fruits, seeds & agri products",
+      "Developed secure customer registration, login, and session management with PHP and MySQL",
+      "Created admin dashboard for inventory management, order tracking, and token approval workflows"
+    ]
+  }
+]

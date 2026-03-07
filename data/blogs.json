@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "slug": "rn-new-architecture",
+    "title": "Boosting React Native Performance: New Architecture Deep Dive",
+    "excerpt": "How enabling the New React Native Architecture improved Soul33's runtime performance by 40% — a real migration story covering JSI, Fabric, TurboModules, and the 40+ library audit.",
+    "date": "Feb 2024",
+    "readTime": "8 min read",
+    "tags": ["React Native", "Performance", "Architecture", "TypeScript"],
+    "color": "#00e5ff",
+    "icon": "⚡",
+    "domain": "mobile"
+  },
+  {
+    "id": 2,
+    "slug": "websocket-chat-rn",
+    "title": "Building Real-Time Chat with WebSocket in React Native",
+    "excerpt": "Lessons from building a production WebSocket group chat supporting 200+ concurrent sessions — covering connection lifecycle, offline queuing, and swipe-to-reply.",
+    "date": "Jan 2024",
+    "readTime": "6 min read",
+    "tags": ["WebSocket", "Real-time", "React Native", "Redux"],
+    "color": "#7c4dff",
+    "icon": "🔌",
+    "domain": "mobile"
+  },
+  {
+    "id": 3,
+    "slug": "ar-tryon-threejs-mediapipe",
+    "title": "AR Try-On: Three.js + MediaPipe in React Native",
+    "excerpt": "How I shipped a real-time AR lipstick try-on using Three.js and MediaPipe Face Landmarker inside a React Native WebView — no native AR SDK needed.",
+    "date": "Dec 2023",
+    "readTime": "10 min read",
+    "tags": ["AR", "Three.js", "MediaPipe", "React Native"],
+    "color": "#ff6b35",
+    "icon": "🎭",
+    "domain": "mobile"
+  },
+  {
+    "id": 4,
+    "slug": "flatlist-optimization",
+    "title": "Optimizing FlatList: Reducing Re-renders by 40%",
+    "excerpt": "A practical guide to memoisation, getItemLayout, windowSize, and keyExtractor techniques that eliminated 40% of unnecessary re-renders in a 100-screen React Native app.",
+    "date": "Nov 2023",
+    "readTime": "5 min read",
+    "tags": ["Performance", "React Native", "FlatList", "Memoisation"],
+    "color": "#00ff88",
+    "icon": "🔄",
+    "domain": "mobile"
+  },
+  {
+    "id": 5,
+    "slug": "nextjs-vs-vite",
+    "title": "Next.js vs Vite + React: When to Choose What",
+    "excerpt": "A practical comparison of Next.js and Vite for React web apps — SSR, SSG, bundle size, and DX based on real project experience.",
+    "date": "Oct 2023",
+    "readTime": "7 min read",
+    "tags": ["Next.js", "Vite", "React", "Web Performance"],
+    "color": "#7c4dff",
+    "icon": "🌐",
+    "domain": "web"
+  },
+  {
+    "id": 6,
+    "slug": "tailwind-at-scale",
+    "title": "Tailwind CSS at Scale: Component Patterns That Work",
+    "excerpt": "How I structure Tailwind CSS in large React projects without creating utility soup — covering cva for variants, design tokens, and the abstraction boundary rule.",
+    "date": "Sep 2023",
+    "readTime": "6 min read",
+    "tags": ["Tailwind CSS", "React", "CSS Architecture", "DX"],
+    "color": "#00ff88",
+    "icon": "🎨",
+    "domain": "web"
+  }
+]

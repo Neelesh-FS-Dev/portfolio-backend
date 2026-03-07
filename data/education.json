@@ -1,0 +1,29 @@
+{
+  "degrees": [
+    {
+      "degree": "Bachelor of Technology — Computer Science Engineering",
+      "shortDegree": "B.Tech, Computer Science",
+      "institution": "Institute of Technology, Nirma University",
+      "location": "Ahmedabad, Gujarat",
+      "period": "Jul 2019 – May 2023",
+      "duration": "4 Years",
+      "institutionBadges": ["NAAC A+ Accredited", "NBA Accredited — CSE", "NIRF Top 150 Engineering", "#1 Engineering College in Gujarat"],
+      "coursework": ["Data Structures & Algorithms", "Operating Systems", "Database Management Systems", "Computer Networks", "Object-Oriented Programming", "Web Technologies", "Software Engineering", "Mobile Application Development"],
+      "activities": ["President — ISTE Students' Chapter (2021–22)", "Executive Member — ISTE Students' Chapter (2019–21)", "Organised 10+ hackathons & workshops for 500+ students"]
+    }
+  ],
+  "certifications": [
+    { "name": "Algorithmic Toolbox", "issuer": "Coursera / UC San Diego", "year": "Nov 2021", "credentialId": "XTNMD5CG83VY", "icon": "📊" },
+    { "name": "Programming for Everybody (Python)", "issuer": "Coursera / University of Michigan", "year": "Oct 2020", "credentialId": "FMYUVTTL22PK", "icon": "🐍" },
+    { "name": "React Native — Professional", "issuer": "Self / Professional", "year": "2023", "credentialId": "", "icon": "📱" },
+    { "name": "JavaScript ES6+ Advanced", "issuer": "Self / Professional", "year": "2022", "credentialId": "", "icon": "⚡" }
+  ],
+  "achievements": [
+    "Deployed 10+ apps to App Store & Play Store serving 20,000+ users with 4.5+ ratings",
+    "Built 5 production React Native apps at EC Info Solutions",
+    "Migrated Android Java → Kotlin & iOS Obj-C → Swift on production apps",
+    "40% performance improvement via New Architecture migration",
+    "Trained 50+ developers in React Native & Flutter",
+    "Elected President of ISTE Students' Chapter — led 500+ member technical community"
+  ]
+}

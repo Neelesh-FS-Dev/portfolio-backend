@@ -1,0 +1,22 @@
+{
+  "techStack": [
+    { "name": "React Native", "level": 95, "domain": "mobile" },
+    { "name": "TypeScript", "level": 90, "domain": "both" },
+    { "name": "Redux Toolkit", "level": 90, "domain": "both" },
+    { "name": "React.js", "level": 85, "domain": "web" },
+    { "name": "JavaScript ES6+", "level": 90, "domain": "both" },
+    { "name": "Node.js", "level": 70, "domain": "web" },
+    { "name": "Firebase", "level": 80, "domain": "mobile" },
+    { "name": "Tailwind CSS", "level": 85, "domain": "web" }
+  ],
+  "skillCategories": [
+    { "title": "Mobile Development",   "icon": "📱", "domain": "mobile", "skills": ["React Native", "TypeScript", "Redux Toolkit", "React Navigation", "Reanimated", "WebSocket", "react-native-track-player", "VisionCamera", "FastImage", "Firebase"] },
+    { "title": "AI / AR",              "icon": "🤖", "domain": "both",   "skills": ["MediaPipe Face Landmarker", "Three.js", "AR Try-On", "Claude API", "OpenAI API", "AI-powered features"] },
+    { "title": "Frontend Web",         "icon": "🌐", "domain": "web",    "skills": ["React.js", "Next.js", "Vite", "Tailwind CSS", "HTML5", "CSS3"] },
+    { "title": "Backend & APIs",       "icon": "⚙️", "domain": "web",    "skills": ["Node.js", "Express.js", "REST APIs", "GraphQL", "Shopify Storefront API", "WebSocket"] },
+    { "title": "State Management",     "icon": "🗃️", "domain": "both",   "skills": ["Redux Toolkit", "Redux Persist", "Context API", "Zustand"] },
+    { "title": "Cloud & DevOps",       "icon": "☁️", "domain": "both",   "skills": ["AWS S3", "Firebase FCM", "Crashlytics", "GitHub Actions CI/CD", "TestFlight", "Play Store"] },
+    { "title": "Native Platforms",     "icon": "📲", "domain": "mobile", "skills": ["Kotlin", "Swift", "Xcode", "Android Studio", "New Architecture", "Java → Kotlin migration"] },
+    { "title": "Tools & Practices",    "icon": "🛠️", "domain": "both",   "skills": ["Git", "Postman", "Figma", "Flipper", "Agile/Scrum", "CI/CD", "App Store Release"] }
+  ]
+}
